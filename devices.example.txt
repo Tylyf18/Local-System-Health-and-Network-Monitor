@@ -1,0 +1,4 @@
+# Copy this file to devices.txt, then list your own devices in the copy.
+# Write one device per line, like this: name = address
+Router = 192.168.1.1
+NAS = 192.168.1.10
